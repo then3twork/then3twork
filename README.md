@@ -7,6 +7,16 @@
   <img src="./assets/JellyNOBG.png" width="300" />
   <h1>NETWORK'S EXTRACTION & AUGMENTATION ORGANIZATION</h1>
   <p>
-    <i>Preserve. Protect. Perfect.</i>
+    <q> <i>Preserve. Protect. Perfect.</i> </q>
   </p>
+</div>
+
+<div align="center">
+  <img src="./assets/Github_Wave.png" width="200" align="right">
+      <h3>WHAT'S NEXA?</h3>
+      <p>
+        NEXA is a cybercore-themed regiment within the social MMORPG <b>Pony Town</b>. </p>
+      <p>
+        We strive to create a community that goes beyond repeatedly attending events for points. Our goal is to provide a space where individuals can connect, socialize, discover new interests, and gradually come out of their shells.
+       </p>
 </div>
