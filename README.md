@@ -4,7 +4,7 @@
 </p>
 
 <div align="center">
-  <img src="./assets/JellyNOBG.png" width="150" />
+  <img src="./assets/JellyNOBG.png" width="300" />
   <h1>NETWORK'S EXTRACTION & AUGMENTATION ORGANIZATION</h1>
   <p>
     <i>Preserve. Protect. Perfect.</i>
