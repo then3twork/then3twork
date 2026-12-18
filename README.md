@@ -1,16 +1,12 @@
-## Hi there 👋
+<p align="left">
+  <img src="https://img.shields.io/badge/STATUS-0B2638?style=flat-square&labelColor=123D55" />
+  <img src="https://img.shields.io/badge/ACTIVE%20%7C%20HOLIDAY%20BREAK!-168DB8?style=flat-square&labelColor=123D55" />
+</p>
 
-<!--
-**then3twork/then3twork** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<div align="center">
+  <img src="./imgreadme/JellyNOBG.png" width="150" />
+  <h1>NETWORK'S EXTRACTION & AUGMENTATION ORGANIZATION</h1>
+  <p>
+    <i>Preserve. Protect. Perfect.</i>
+  </p>
+</div>
